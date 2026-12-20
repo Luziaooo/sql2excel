@@ -1,0 +1,4 @@
+openpyxl>=3.1.5,<4
+sqlglot>=28
+PyMySQL[rsa]>=1.1
+psycopg[binary]>=3.3

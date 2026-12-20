@@ -1,0 +1,35 @@
+Looking in indexes: https://mirrors.aliyun.com/pypi/simple/
+Collecting SQLAlchemy<3,>=2.0.45 (from -r requirements.txt (line 1))
+  Downloading sqlalchemy-2.1.10-cp314-cp314-win_amd64.whl (2.5 MB)
+     ---------------------------------------- 2.5/2.5 MB 64.3 kB/s  0:00:38
+Collecting openpyxl<4,>=3.1.5 (from -r requirements.txt (line 2))
+  Downloading openpyxl-3.1.5-py2.py3-none-any.whl (250 kB)
+Collecting sqlglot>=28 (from -r requirements.txt (line 3))
+  Downloading sqlglot-30.41.0-py3-none-any.whl (900 kB)
+     ---------------------------------------- 900.6/900.6 kB 66.1 kB/s  0:00:13
+Collecting PyMySQL>=1.1 (from PyMySQL[rsa]>=1.1->-r requirements.txt (line 4))
+  Downloading pymysql-1.2.4-py3-none-any.whl (46 kB)
+Collecting psycopg>=3.3 (from psycopg[binary]>=3.3->-r requirements.txt (line 5))
+  Downloading psycopg-3.3.10-py3-none-any.whl (228 kB)
+Collecting typing-extensions>=4.6.0 (from SQLAlchemy<3,>=2.0.45->-r requirements.txt (line 1))
+  Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+Collecting et-xmlfile (from openpyxl<4,>=3.1.5->-r requirements.txt (line 2))
+  Downloading et_xmlfile-2.0.0-py3-none-any.whl (18 kB)
+Collecting tzdata (from psycopg>=3.3->psycopg[binary]>=3.3->-r requirements.txt (line 5))
+  Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+Collecting psycopg-binary==3.3.10 (from psycopg[binary]>=3.3->-r requirements.txt (line 5))
+  Downloading psycopg_binary-3.3.10-cp314-cp314-win_amd64.whl (3.0 MB)
+     ---------------------------------------- 3.0/3.0 MB 57.9 kB/s  0:00:49
+Collecting cryptography>=46.0.7 (from PyMySQL[rsa]>=1.1->-r requirements.txt (line 4))
+  Downloading cryptography-51.0.1-cp311-abi3-win_amd64.whl (4.0 MB)
+     ---------------------------------------- 4.0/4.0 MB 61.8 kB/s  0:01:04
+Collecting cffi>=2.0.0 (from cryptography>=46.0.7->PyMySQL[rsa]>=1.1->-r requirements.txt (line 4))
+  Downloading cffi-2.1.1-cp314-cp314-win_amd64.whl (187 kB)
+Collecting pycparser (from cffi>=2.0.0->cryptography>=46.0.7->PyMySQL[rsa]>=1.1->-r requirements.txt (line 4))
+  Downloading pycparser-3.12-py3-none-any.whl (62 kB)
+Installing collected packages: tzdata, typing-extensions, sqlglot, PyMySQL, pycparser, psycopg-binary, et-xmlfile, SQLAlchemy, psycopg, openpyxl, cffi, cryptography
+
+Successfully installed PyMySQL-1.2.4 SQLAlchemy-2.1.10 cffi-2.1.1 cryptography-51.0.1 et-xmlfile-2.0.0 openpyxl-3.1.5 psycopg-3.3.10 psycopg-binary-3.3.10 pycparser-3.12 sqlglot-30.41.0 typing-extensions-4.16.0 tzdata-2026.6
+
+[notice] A new release of pip is available: 26.2.2 -> 26.3.1
+[notice] To update, run: D:\codexHome\dailyTalking\sql_excel\.venv\Scripts\python.exe -m pip install --upgrade pip
